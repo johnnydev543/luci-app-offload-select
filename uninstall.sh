@@ -16,5 +16,5 @@ sed -i '/offload.select/d; /offload_select/d' /etc/sysupgrade.conf
 rm -f /tmp/luci-indexcache*
 /etc/init.d/rpcd reload
 echo "removed. Rules still active: /etc/nftables.d/20-offload-select.nft"
-echo "to drop them: rm it, then 'nft delete table inet fw4 && /etc/init.d/firewall start'"
+echo "to drop them: rm it, then run '/etc/init.d/firewall restart'"
 EOF
