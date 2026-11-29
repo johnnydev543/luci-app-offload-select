@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: zh_Hant\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Offload Select"
+msgstr "Offload 選擇"
+
+msgid "Offload traffic of every network that is not excluded. Keep \"Flow offloading type\" on the firewall page set to None, otherwise these settings have no effect."
+msgstr "只加速沒有被排除的網路。防火牆頁的「Flow offloading type」要保持 None，否則本頁設定不生效。"
+
+msgid "Enable"
+msgstr "啟用"
+
+msgid "When disabled, nothing is offloaded."
+msgstr "停用後完全不做加速。"
+
+msgid "Hardware offloading"
+msgstr "硬體加速"
+
+msgid "When off, only software offloading is used."
+msgstr "關閉時只做軟體加速。"
+
+msgid "Excluded networks"
+msgstr "不加速的網路"
+
+msgid "Traffic to or from a selected network is not offloaded, neither in software nor in hardware. Select networks where Wi-Fi clients roam between access points. Selecting none offloads everything."
+msgstr "勾選的網路，進出流量都不做軟、硬體加速。Wi-Fi 裝置會在多台 AP 之間漫遊的網路應該勾選。全部不勾代表全部加速。"
+
+msgid "Flowtable devices"
+msgstr "加速表的介面"
+
+msgid "Normally only the WAN and wired ports. Do not select Wi-Fi or bridge devices."
+msgstr "一般只選 WAN 和有線埠，不要選 Wi-Fi 介面或橋接介面。"
+
+msgid "Loading…"
+msgstr "讀取中…"
+
+msgid "Current status"
+msgstr "目前狀態"

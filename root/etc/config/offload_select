@@ -1,0 +1,11 @@
+
+config offload_select 'main'
+	option enabled '1'
+	option hw '1'
+	list exclude 'home'
+	list device 'eth1'
+	list device 'lan1'
+	list device 'lan2'
+	list device 'lan3'
+	list device 'lan4'
+	list device 'lan5'

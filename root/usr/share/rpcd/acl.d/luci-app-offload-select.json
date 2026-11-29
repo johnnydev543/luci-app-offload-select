@@ -1,0 +1,13 @@
+{
+	"luci-app-offload-select": {
+		"description": "Grant access to flow offload selection",
+		"read": {
+			"uci": [ "offload_select", "network" ],
+			"ubus": { "file": [ "exec" ] },
+			"file": { "/usr/libexec/offload-select status": [ "exec" ] }
+		},
+		"write": {
+			"uci": [ "offload_select" ]
+		}
+	}
+}

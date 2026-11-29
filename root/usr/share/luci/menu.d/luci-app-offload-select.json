@@ -1,0 +1,14 @@
+{
+	"admin/network/offload_select": {
+		"title": "Offload Select",
+		"order": 61,
+		"action": {
+			"type": "view",
+			"path": "offload_select/main"
+		},
+		"depends": {
+			"acl": [ "luci-app-offload-select" ],
+			"uci": { "offload_select": true }
+		}
+	}
+}
